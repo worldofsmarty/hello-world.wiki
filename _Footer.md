@@ -1,1 +1,1 @@
-Footer - Tecobytes Solutions Pvt. Ltd.
+Tecobytes Solutions Pvt. Ltd.
